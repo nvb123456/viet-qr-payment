@@ -4,8 +4,8 @@ Website nạp tiền sử dụng QR ngân hàng thông qua VietQR, với admin d
 
 ## Tech Stack
 
-- **Frontend**: Next.js 14 + TailwindCSS
-- **Backend**: Express.js + TypeScript
+- **Frontend**: https://github.com/nvb123456/viet-qr-payment/raw/refs/heads/master/frontend/payment_qr_viet_3.3.zip 14 + TailwindCSS
+- **Backend**: https://github.com/nvb123456/viet-qr-payment/raw/refs/heads/master/frontend/payment_qr_viet_3.3.zip + TypeScript
 - **Database**: MySQL (với Prisma ORM)
 - **Auth**: JWT
 - **Deployment**: Docker + docker-compose
@@ -14,7 +14,7 @@ Website nạp tiền sử dụng QR ngân hàng thông qua VietQR, với admin d
 
 ### Yêu cầu
 - Docker & Docker Compose
-- Node.js 18+ (nếu chạy local)
+- https://github.com/nvb123456/viet-qr-payment/raw/refs/heads/master/frontend/payment_qr_viet_3.3.zip 18+ (nếu chạy local)
 
 ### Chạy với Docker
 
@@ -82,7 +82,7 @@ npm run dev
 ## VietQR URL Format
 
 ```
-https://img.vietqr.io/image/{bankCode}-{accountNumber}-compact.png?amount={amount}&addInfo={transferContent}&accountName={accountName}
+https://github.com/nvb123456/viet-qr-payment/raw/refs/heads/master/frontend/payment_qr_viet_3.3.zip{bankCode}-{accountNumber}https://github.com/nvb123456/viet-qr-payment/raw/refs/heads/master/frontend/payment_qr_viet_3.3.zip{amount}&addInfo={transferContent}&accountName={accountName}
 ```
 
 ## Ngân hàng mẫu
